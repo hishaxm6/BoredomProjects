@@ -1,0 +1,3 @@
+Speed = Distance / Time
+Time = Distance / Speed
+Distance = Speed * Time

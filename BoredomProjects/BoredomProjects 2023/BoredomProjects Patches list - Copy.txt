@@ -1,0 +1,7 @@
+Date: 3 January 2024
+Made changes to BoredomProjects 5,
+Added area of rhombus
+
+Date: 3 April 2024
+Made Changes to BoredomProject 6,
+Didn't work when I first made it, but, now it works.

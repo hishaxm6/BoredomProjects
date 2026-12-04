@@ -1,0 +1,12 @@
+kg to lbs = kg x 2.205
+lbs to kg = lbs / 2.205
+
+KG - TON
+kg to ton = kg / 907.2
+ton to kg = ton x 907.2 
+
+lbs - TON
+lbs to ton = lbs / 2000
+ton to lbs = ton x 2000
+
+(US TON)

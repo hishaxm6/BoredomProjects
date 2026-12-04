@@ -1,0 +1,35 @@
+BoredomProjects 2023:
+BoredomProject 1: Calculator I guess? I don't know what to call it.
+BoredomProject 2: Creates a txt file and writes whatever you wrote here.
+BoredomProject 3: Check if LHS = RHS
+User will give 2 set of numbers and will check if LHS = RHS in addition, multiplication, subtraction, division.
+BoredomProject 4: Number guessing Game
+BoredomProject 5: Finds Perimeter and Area
+BoredomProject 6 (Last BoredomProject of 2023): Converts Fahrenheit to Degrees Celsius and vice versa
+
+(Make atleast 10 BoredomProjects this year (2024))
+BoredomProjects 2024:
+BoredomProject 1: BMI calculator for both metric and, imperial system
+BoredomProject 2: Density Calculator
+BoredomProject 3: Hectare to m² and vice versa converter
+BoredomProject 4: Calculates Distance travelled, Time taken to travel, Speed, and, Average Speed
+BoredomProject 5: Calculate the perimeter and area of triangle
+BoredomProject 6: KG - LBS, LBS - KG
+ 				     KG - TON, TON - KG
+				     LBS- TON, TON - LBS
+BoredomProject 7: Geometry Dash Copy
+BoredomProject 8: Calculates the concentration of a given solution
+BoredomProject 9: Application related to weight and mass
+BoredomProject 10: Calculates weight of an object
+BoredomProject 11 (Last BoredomProject of 2024): Student Management System
+
+Note from Hisham (31/12/24):
+It's been another year...
+And I smashed my goal of making 10 boredom projects, I made 11
+So its gonna be the same goals for next year,
+10 projects but more advanced than the last year
+And the last one I made for 2024 was in 22nd december and it is the most advanced one I made.
+Out with a bang I guess... 🫡🔥😔😌
+good bye!
+
+BoredomProjects 2025:
